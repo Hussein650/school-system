@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>لوحة التحكم</title>
+    <!-- google font -->
+    <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css"/>
+</head>
+<body class="bg-gray-50 font-sans" style="font-family: 'El Messiri', 'sans-serif'">
+
+  <!-- Top Navbar -->
+  <header class="fixed top-0 left-0 w-full z-20 flex justify-between items-center bg-blue-800 text-white px-4 md:px-6 py-3 shadow">
+    <div class="flex items-center space-x-2">
+      <div class="bg-white rounded py-1 px-3 me-3">
+        <i class="fa-solid fa-box text-blue-800 text-xl"></i>
+      </div>
+      <span class="text-base md:text-lg font-semibold">لوحة التحكم</span>
+    </div>
+
+    <div class="flex items-center space-x-3 md:space-x-4">
+      <div class="flex items-center space-x-2">
+        <div class="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center">
+          <span class="font-bold">ح</span>
+        </div>
+        <span class="hidden sm:inline font-semibold ps-3">
+            حسين شريف
+            <span class="ps-3">▾</span>
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <div class="pt-16 flex flex-col md:flex-row min-h-screen">
+
+    <!-- Sidebar for Desktop -->
+    <aside class="hidden md:flex w-20 bg-white shadow-lg flex-col items-center py-4 space-y-6">
+        <button class="p-3 hover:bg-blue-100 rounded-xl">
+            <i class="fa-solid fa-magnifying-glass text-gray-600 text-xl"></i>
+        </button>
+        <button class="p-3 hover:bg-blue-100 rounded-xl">
+            <i class="fa-solid fa-calendar text-gray-600 text-xl"></i>
+        </button>
+        <button class="p-3 hover:bg-blue-100 rounded-xl">
+            <i class="fa-solid fa-users text-gray-600 text-xl"></i>
+        </button>
+        <button class="p-3 hover:bg-blue-100 rounded-xl">
+            <i class="fa-solid fa-file-lines text-gray-600 text-xl"></i>
+        </button>
+        <button class="p-3 hover:bg-blue-100 rounded-xl">
+            <i class="fa-solid fa-star text-gray-600 text-xl"></i>
+        </button>
+
+        <div class="mt-auto mb-2">
+            <button class="p-3 bg-blue-800 text-white rounded-xl shadow-md">
+                <i class="fa-solid fa-house text-xl"></i>
+            </button>
+        </div>
+
+        <button class="p-3 hover:bg-blue-100 rounded-xl mb-4">
+            <i class="fa-solid fa-gear text-gray-600 text-xl"></i>
+        </button>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 p-4 md:p-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+      
+      <!-- Time at Work Card -->
+      <div class="bg-white rounded-2xl p-6 shadow">
+        <h2 class="text-gray-600 font-semibold mb-2">أوقات العمل</h2>
+      </div>
+
+      <!-- My Actions Card -->
+      <div class="bg-white rounded-2xl p-6 shadow flex flex-col justify-center items-center">
+        <h2 class="text-gray-600 font-semibold mb-4">الاحداث</h2>
+        <div class="flex flex-col items-center text-gray-400">
+          <i class="fa-solid fa-clipboard-list text-4xl mb-2"></i>
+          <p>لا توجد أحداث</p>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Bottom Navigation for Mobile -->
+  <nav class="fixed bottom-0 left-0 w-full bg-white border-t shadow-lg flex justify-around items-center py-2 md:hidden">
+    <button class="text-blue-800">
+      <i class="fa-solid fa-house text-xl"></i>
+    </button>
+    <button class="text-gray-600 hover:text-blue-800">
+      <i class="fa-solid fa-magnifying-glass text-xl"></i>
+    </button>
+    <button class="text-gray-600 hover:text-blue-800">
+      <i class="fa-solid fa-calendar text-xl"></i>
+    </button>
+    <button class="text-gray-600 hover:text-blue-800">
+      <i class="fa-solid fa-users text-xl"></i>
+    </button>
+    <button class="text-gray-600 hover:text-blue-800">
+      <i class="fa-solid fa-gear text-xl"></i>
+    </button>
+  </nav>
+
+</body>
+</html>
